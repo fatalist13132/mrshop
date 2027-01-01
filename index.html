@@ -36,7 +36,7 @@
     }
 
     header {
-      margin-bottom: 100px;
+      margin-bottom: 96px;
     }
 
     .brand {
@@ -55,19 +55,118 @@
     }
 
     section {
-      margin-bottom: 96px;
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-
-    section.visible {
-      opacity: 1;
-      transform: translateY(0);
+      margin-bottom: 88px;
     }
 
     .section-label {
       font-size: 10px;
       text-transform: uppercase;
       letter-spacing: 0.14em;
-      color: rgba(255, 255, 255,
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 16px;
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .link-item {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 12px;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .link-item:hover {
+      border-color: rgba(255, 255, 255, 0.5);
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    .link-meta {
+      color: rgba(255, 255, 255, 0.45);
+      font-size: 11px;
+    }
+
+    footer {
+      margin-top: 72px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 96px 22px 110px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">HeavenlyShop</div>
+      <div class="subtitle">Привет. Это самое начало моего проекта.</div>
+    </header>
+
+    <section>
+      <div class="section-label">О проекте</div>
+      <p>
+        Я запускаю небольшой магазин, где буду привозить вещи напрямую из Китая и Вьетнама и продавать их по адекватным, честным ценам без лишних накруток.
+      </p>
+      <p>
+        Моя цель — отбирать действительно интересные позиции, за которые не стыдно, и делать покупку максимально простой и понятной.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-label">Техника</div>
+      <p>
+        Отдельное направление — покупка и продажа техники по городу. Ищу выгодные варианты, проверяю состояние и предлагаю по хорошей цене.
+      </p>
+      <p>
+        По вопросам покупки или продажи техники можно писать напрямую: <strong style="font-weight: 500;">@Egor3xx1</strong>.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-label">Как поддержать</div>
+      <p>
+        Пока это только задумка и первые шаги. Если проект кажется тебе интересным, ты можешь поддержать его прямо сейчас — пригласить друзей в канал или написать по поводу покупки.
+      </p>
+      <div class="links">
+        <a href="https://t.me/+3jRAx_eTlb1iZTcy" target="_blank" rel="noopener noreferrer" class="link-item">
+          <span>Пригласить друзей в канал</span>
+          <span class="link-meta">Telegram ↗</span>
+        </a>
+        <a href="https://t.me/Egor3xx1" target="_blank" rel="noopener noreferrer" class="link-item">
+          <span>Написать по поводу покупки</span>
+          <span class="link-meta">@Egor3xx1 ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      HeavenlyShop — скоро будет больше.
+    </footer>
+  </main>
+</body>
+</html>
